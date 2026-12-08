@@ -1,0 +1,18 @@
+# Build output
+build/
+*.o
+*.d
+kernel
+kernel.asm
+kernel.sym
+fs.img
+
+# Course-provided files (not part of this repository)
+lib/
+test/
+
+# IDE / OS
+.idea/
+cmake-build-*/
+.vscode/
+.DS_Store
